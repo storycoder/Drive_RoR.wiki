@@ -7,5 +7,5 @@ Learning Environment
 
 Development Environment
 * Using [Cloud9](https://c9.io/), take what you learned in Codecademy to write a program that prints a sentence which tells us your first and last name along with who your favorite band/performer is?
-
+* If program works, push to your github page. (We will go over in class)
 
