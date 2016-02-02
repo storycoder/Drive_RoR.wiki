@@ -1,5 +1,7 @@
 **What You'll Work On**
+Opening Discussion - President Barack Obama listing helping student learn to code as a priority in his 2016 address on the state of the Union. 
 
+[Here's](https://www.youtube.com/watch?v=zDNoJHEambA) a video from the Whitehouse that explains why.
 Learning Environment
 * [Codecademy: Unit 1 - Introduction to Ruby](https://www.codecademy.com/learn/ruby)
   * [Lesson 1: Introduction to Ruby](https://www.codecademy.com/courses/ruby-beginner-en-d1Ylq/0/1?curriculum_id=5059f8619189a5000201fbcb)
