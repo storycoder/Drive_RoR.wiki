@@ -1,15 +1,15 @@
 # You Wrote Your First Ruby Program!!
 Hi everyone! 
 
-You've made it through week two. That's awesome! Did you enjoy writing your own program? If so feel free to keep pushing in Codecademy, because there's so much power at your finger tips. If you're really looking for more, there's also a great book I highly recommend. It's called [Learn to Program Ruby](https://pine.fm/LearnToProgram) by Chris Pine. There's a free version there and options to purchase the most up-to-date one as well. Feel free to dive in and let me know if you have questions. 
+You've made it through week two and wrote your first Rubt program. Congratulations! That's awesome! Did you enjoy writing your own program? If so, feel free to keep pushing ahead in Codecademy because the more you invest in your learning, the more power you'll have at your finger tips. If you're really looking for more learning material, there's also a great book I highly recommend. It's called [Learn to Program Ruby](https://pine.fm/LearnToProgram) by Chris Pine. There's a free version there and options to purchase the most up-to-date one as well. Feel free to dive in and let me know if you have questions. 
 
 ## Now for the Recap
-Today we picked up where we were last we and picked up where we left off in Unit 1 of Code Academy's Ruby Course. 
+Today we picked up where we picked up where we left off in week one inside Unit 1 of Code Academy's Ruby Course. 
 Based on what you've learned, you should now know about the three types of variables (strings, numbers, and booleans). We learned how to use ```print``` or ```puts``` to return information we assigned to the console. Finally we learned about ```gets.chomp``` and how it's used to store user input from the console into a variable.
 
-Once we got through that, we took what we'd learned so far and used it to write our first program together in [Cloud 9](https://c9.io) that displays a user's first name, last name and favorite musical act or performer in a paragraph.
+Once we got through that, we took what we'd learned and used it to write our first program together in [Cloud 9](https://c9.io) that displays a user's first name, last name and favorite musical act or performer in a paragraph.
 
-Unlike the learning environment built into Codecademy, the live development environment in Cloud 9 was not set up for us. We had to learn to do that ourselves, which is a good thing because now you have the world of programming at your finger tips. Here's steps we took below:
+Unlike the learning environment built into Codecademy, the live development environment in Cloud 9 was not set up for us to just start writing code. We had to learn to do that ourselves, which is a good thing because now you have the world of programming at your finger tips. Here's steps we took below:
 
 1. Once properly logged into Cloud 9, we selected the giant plus to "Create new workspace."
 2. We named our space, selected "Ruby" for our programming language - NOT RUBY ON RAILS! - and clicked the "Create Workspace" button. 
