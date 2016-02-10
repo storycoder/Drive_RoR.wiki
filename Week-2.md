@@ -24,7 +24,7 @@ Unlike the learning environment built into Codecademy, the live development envi
 That's all we did in class today. Next week, we're going to work on Unit 2 of the Codeacademy Ruby course and work together on how to use Github manage versions of the programs we write. 
 
 ## Homework
-* Capitalize the variables we created in our favorite act/performer program. [here](https://github.com/storycoder/Drive_RoR/blob/master/fave.rb) (Feel free to go back to what you learned in Codecademy as a resource. You can also ask your friends in the course as well. Programming is very collaborative, so asking is not cheating. In fact, it's often essential your success. 
+* Capitalize the variables we created in our [favorite act/performer program](https://github.com/storycoder/Drive_RoR/blob/master/fave.rb). (Feel free to go back to what you learned in Codecademy as a resource. You can also ask your friends in the course as well. Programming is very collaborative, so asking is not cheating. In fact, it's often essential your success. 
 * Please have the first two learning blocks in Unit 1 of Codecademy's Ruby course completed. After that, you're welcome to move ahead of the class as far as you'd like to try.
 * If you have not already done so, please set up your [Github](https://github.com) and Cloud9(https://c9.io) accounts. 
 
