@@ -15,4 +15,4 @@
 
 ##Extra Credit
 Don't think about actual code for this. Instead just try to conceptualize the steps in order we'll need to make our game a good experience for our users. You don't have to try and list everything, but I'd love for you to consider two or three of these steps. (If you want to try the whole list, that's awesome! By all means have at it!!)
-* Example: _We need to create a way for the user to win or lose against the computer. _
+* Example: _We need to create a way for the user to win or lose against the computer._
