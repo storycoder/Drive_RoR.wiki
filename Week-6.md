@@ -11,4 +11,4 @@ In class we further programed our game to consider all the final outcomes that c
 
 ##Homework 
 Figure out how to break the infinite loop in our Rock, Paper, Scissors game, program it and post your working solution to our [Google Group](https://groups.google.com/forum/#!forum/oberryruby). This first one to do this wins a $5 Starbucks Gift card. 
-**Hint:** There's nothing new to learn here. Keep looping and involve the same old variables and one of the same old chomp. Please don't give up. Post your questions in the Google Group.
+**Hint:** There's nothing new to learn here. Keep looping and involve the same old variables and one of the same old chomps. Please don't give up. Post your questions in the Google Group.
